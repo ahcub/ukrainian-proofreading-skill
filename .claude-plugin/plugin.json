@@ -1,0 +1,8 @@
+{
+  "name": "ukrainian-proofreading",
+  "version": "0.1.0",
+  "description": "Proofreading Ukrainian text: 2019 orthography, Russianisms and surzhyk, grammar, punctuation and typography, with author voice preserved.",
+  "author": { "name": "ahcub" },
+  "license": "MIT",
+  "keywords": ["ukrainian", "proofreading", "українська", "вичитка", "суржик", "grammar"]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ukrainian-proofreading",
+  "owner": { "name": "ahcub" },
+  "plugins": [
+    {
+      "name": "ukrainian-proofreading",
+      "source": "./",
+      "description": "Proofreading Ukrainian text: 2019 orthography, Russianisms and surzhyk, grammar, punctuation and typography."
+    }
+  ]
+}
