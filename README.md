@@ -20,9 +20,18 @@ The skill checks Ukrainian text against **Український правопи�
 
 ### Claude Code (plugin)
 
-```bash
+Inside a Claude Code session:
+
+```
 /plugin marketplace add ahcub/ukrainian-proofreading-skill
 /plugin install ukrainian-proofreading@ukrainian-proofreading
+```
+
+Or from your shell:
+
+```bash
+claude plugin marketplace add ahcub/ukrainian-proofreading-skill
+claude plugin install ukrainian-proofreading@ukrainian-proofreading
 ```
 
 ### Claude Code (personal skill)
